@@ -1,0 +1,10 @@
+Problem 1 – Binary Search Tree (BST)
+This assignment implements a Binary Search Tree (BST) in Java with two main abstract data types: Node and BST. The program supports four operations — add(value), delete(value), findNode(value), and printTree(). Each run randomly generates between 5 and 50 unique integers (1–1000), builds the initial BST, and then demonstrates adding, deleting, and searching nodes. The tree structure and traversal results are printed after every operation.
+
+Problem 2 – Morse Vowel Combinations
+This program reads several Morse-code input files and counts how many possible sequences can be formed using only vowels (A, E, I, O, U).  Each vowel is represented by its Morse pattern — A (. -), E (.), I (..), O (---), U (..-).  The code applies a dynamic-programming algorithm to calculate the number of valid vowel combinations for each file and prints results in the required format:
+File Input: vowel_inputX.txt / The Number of Vowel combinations is: ….
+
+Problem3
+This program solves Problem 3 by computing the longest alternating increasing sequence formed from two input sequences A and B. A valid sequence must strictly increase in value, alternate between the two sequences at each step (either A→B→A… or B→A→B…), and preserve the original order within each sequence as required by the subsequence constraint.  The input files follow a simple four-line format containing the lengths of A and B followed by their elements, and the program supports both filenames with and without a “.txt” extension.
+To find the correct longest sequence, I implemented a memoized dynamic programming approach that explores all valid transitions between A and B while enforcing increasing order and index constraints.  By evaluating both possible starting points (beginning in A or beginning in B), the algorithm guarantees the true maximum sequence length based on the assignment rules. 
